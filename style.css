@@ -1,0 +1,74 @@
+/* General Body Styling */
+body {
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  height: 100vh;
+  background-color: #343a40;
+  color: #ffffff;
+  position: fixed;
+  width: 250px;
+  transition: all 0.3s ease;
+}
+
+.sidebar h4 {
+  margin: 0;
+}
+
+.sidebar a {
+  color: #ffffff;
+  text-decoration: none;
+  display: block;
+  padding: 12px 20px;
+  transition: 0.2s;
+}
+
+.sidebar a:hover {
+  background-color: #495057;
+}
+
+/* Active Link (used in JS) */
+.sidebar a.active {
+  background-color: #0d6efd;
+}
+
+/* Main Content */
+.content {
+  margin-left: 250px;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Table */
+.table {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}
